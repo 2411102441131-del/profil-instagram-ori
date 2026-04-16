@@ -14,7 +14,7 @@
 <body>
   <div class="d-flex">
     <!-- Sidebar -->
-    <aside class="sidebar d-flex flex-column">
+    <div class="sidebar d-flex flex-column">
       <h1 class="h4 fw-bold mb-4">𝓘𝓷𝓼𝓽𝓪𝓰𝓻𝓪𝓶</h1>
       <nav class="d-flex flex-column gap-3">
         <a href="#">Home</a>
@@ -34,16 +34,16 @@
 
 
     <!-- Konten utama -->
-    <main class="flex-grow-1 p-4">
+   <div class="flex-grow-1 p-4">
       <!-- Profile -->
-      <section class="profile d-flex align-items-center gap-4">
-        <div class="profile__image">
+      <div class="d-flex align-items-center gap-4">
+        <div class="profile-pic-border">
           <img src="2.png" alt="Foto Profil" />
         </div>
         <div>
           <div class="d-flex align-items-center gap-3 mb-3">
             <h2 class="h4 mb-0">aryaa.aa_</h2>
-            <button class="btn btn-outline-secondary btn-sm">Edit Profile</button>
+            <button class="btn-custom">Edit profile</button>
             <button class="btn-custom">archive</button>
           </div>
           <div class="d-flex gap-4 mb-3">
@@ -62,9 +62,11 @@
 
       <!-- Feeds -->
       <div class="row row-cols-3 g-2 mt-5" style="max-width: 64rem;">
-        <div class="col">
-  <img src="9.jpg" class="img-fluid" alt="Post 1">
-</div>
+       <div class="col">
+          <div class="post-container">
+            <img src="9.jpg" alt="Post 1" />
+          </div>
+        </div>
         <div class="col">
           <div class="post-container">
             <img src="7.jpg" alt="Post 3" />
